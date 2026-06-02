@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Xap4ZUaxK+c=",
+  "success": true,
+  "projectFilePath": "/home/ander/Downloads/bad_solid/SolidShopDemo/SolidShopDemo.csproj",
+  "expectedPackageFiles": [
+    "/home/ander/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

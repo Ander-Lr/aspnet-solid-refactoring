@@ -1,0 +1,88 @@
+@model IEnumerable<SolidShopDemo.Models.Order>
+
+@{
+    ViewData["Title"] = "SolidShopDemo";
+}
+
+<section class="hero-panel mb-4">
+    <div class="hero-copy">
+        <p class="eyebrow">Practica academica</p>
+        <h1 class="display-5 fw-bold">SolidShopDemo</h1>
+        <p class="lead mb-0">
+            Aplicacion MVC sencilla para analizar principios SOLID mediante errores de diseno intencionales.
+        </p>
+    </div>
+    <div class="hero-note">
+        <strong>Objetivo:</strong>
+        <span>Explorar pedidos, pagos y notificaciones en memoria.</span>
+    </div>
+</section>
+
+@if (ViewBag.Message is not null)
+{
+    <div class="alert alert-info shadow-sm">
+        @ViewBag.Message
+    </div>
+}
+
+<div class="card shadow-sm border-0 mb-4">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table align-middle table-hover orders-table">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Cliente</th>
+                        <th>Producto</th>
+                        <th class="text-end">Total</th>
+                        <th>Estado</th>
+                        <th>Pago</th>
+                        <th class="text-center">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var order in Model)
+                    {
+                        <tr>
+                            <td>@order.Id</td>
+                            <td>@order.CustomerName</td>
+                            <td>@order.ProductName</td>
+                            <td class="text-end">@order.Total.ToString("C")</td>
+                            <td>
+                                <span class="badge text-bg-secondary">@order.Status</span>
+                            </td>
+                            <td>@order.PaymentType</td>
+                            <td>
+                                <div class="d-flex gap-2 justify-content-center">
+                                    <form asp-action="ProcessPayment" method="post">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@order.Id" />
+                                        <button type="submit" class="btn btn-sm btn-primary">Procesar pago</button>
+                                    </form>
+                                    <form asp-action="SendNotification" method="post">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@order.Id" />
+                                        <button type="submit" class="btn btn-sm btn-outline-dark">Enviar notificacion</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<section class="card shadow-sm border-0">
+    <div class="card-body">
+        <h2 class="h4 mb-3">Pistas de revision SOLID</h2>
+        <ul class="hint-list mb-0">
+            <li>Observar como una sola clase concentra validacion, calculo, pago, log y actualizacion de estado.</li>
+            <li>Revisar el bloque condicional de metodos de pago para detectar que ocurre cuando aparece una opcion nueva.</li>
+            <li>Examinar la jerarquia de pago y la clase que rompe el comportamiento esperado.</li>
+            <li>Notar la interfaz grande y los metodos que no encajan con la responsabilidad real de la clase.</li>
+            <li>Identificar dependencias concretas creadas con <code>new</code> dentro de la logica de negocio.</li>
+        </ul>
+    </div>
+</section>

@@ -1,0 +1,194 @@
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/appsettings.Development.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/appsettings.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.staticwebassets.runtime.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.staticwebassets.endpoints.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.exe
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.deps.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.runtimeconfig.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.dll
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.pdb
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/rpswa.dswa.cache.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.AssemblyInfoInputs.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.AssemblyInfo.cs
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.csproj.CoreCompileInputs.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.RazorAssemblyInfo.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.RazorAssemblyInfo.cs
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/rjimswa.dswa.cache.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/scopedcss/bundle/SolidShopDemo.styles.css
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/scopedcss/projectbundle/SolidShopDemo.bundle.scp.css
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/58nyn3ds77-{0}-uyqx54trdp-uyqx54trdp.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/dd9zxnb952-{0}-61n19gt1b8-61n19gt1b8.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/nfsu94wmzc-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/lkfzxr10b1-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/bnqhu28vkz-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/nkp8vy44ny-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/lqieqs3z4w-{0}-aexeepp0ev-aexeepp0ev.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/9hsvl868ab-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/s8ekfy6mpp-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/3x1f80y8hd-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/g0ddpm7ldl-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/dy4ggms3m3-{0}-ub07r2b239-ub07r2b239.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/akqgytpine-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/mrgnbl9c90-{0}-b7pk76d08c-b7pk76d08c.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/vxi950txx8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/6fqrn381ow-{0}-rzd6atqjts-rzd6atqjts.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/nm77wi1b51-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/pfjrpt6l16-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/bpiqxi9l7g-{0}-jd9uben2k1-jd9uben2k1.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xiay87hvfj-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/i2jlhtk8p4-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/0pkjtkxotf-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/4kp76i5m1a-{0}-c2oey78nd0-c2oey78nd0.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/l238j007h6-{0}-tdbxkamptv-tdbxkamptv.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/uyo5jshjaq-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/83ws2thm3k-{0}-06098lyss8-06098lyss8.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/b9ybj4cynk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/wizaaw84ih-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/k20yllv8eq-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/a9zou36hpv-{0}-46ein0sx1k-46ein0sx1k.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/v3xi2zfasx-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/omiprez5qj-{0}-37tfw0ft22-37tfw0ft22.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/3ot0y1whob-{0}-hrwsygsryq-hrwsygsryq.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/qqkwlloki8-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/1ji918tvlz-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/yw126ry0an-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/w9pbrq2pdo-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xn84fmf23h-{0}-493y06b0oq-493y06b0oq.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/b2ikijpvt3-{0}-iovd86k7lj-iovd86k7lj.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/tx00wbsn9m-{0}-vr1egmr9el-vr1egmr9el.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/w9858uwvvj-{0}-kbrnm935zg-kbrnm935zg.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/zt116s7p18-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/l27mm7dgjh-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/othtf462ys-{0}-notf2xhcfb-notf2xhcfb.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/po9moyyju1-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/ogjy4kbjug-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/8hn4wzujv9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/ocjaql45gl-{0}-47otxtyo56-47otxtyo56.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/aba3ebd4p3-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xjttn3mk3h-{0}-356vix0kms-356vix0kms.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/cw03u0shpw-{0}-83jwlth58m-83jwlth58m.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/eym4mhj3gt-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/yzu6jsv9yl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/pnxxxxc1ze-{0}-ag7o75518u-ag7o75518u.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/i43w9e9aqp-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/8bg4fvycjq-{0}-0i3buxo5is-0i3buxo5is.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/24k67im8fk-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/vxestaj4m8-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/1ogueznlo3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/23pm0mvt3v-{0}-muycvpuwrr-muycvpuwrr.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/41v0z8mjtv-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/fx4dz8ir8s-{0}-mlv21k5csn-mlv21k5csn.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/stmtj6jszh-{0}-gvmq89wlcy-gvmq89wlcy.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xq89g909w4-{0}-gvmq89wlcy-gvmq89wlcy.gz
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.build.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.build.json.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.development.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/swae.build.ex.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.dll
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/refint/SolidShopDemo.dll
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.pdb
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.genruntimeconfig.cache
+C:/Users/geova/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/1 PPA 2026  Abril - Septiembre/Aplicaciones Distribuidas/bad_solid/SolidShopDemo/obj/Debug/net10.0/ref/SolidShopDemo.dll
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/appsettings.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/appsettings.Development.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.staticwebassets.runtime.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.staticwebassets.endpoints.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.deps.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.runtimeconfig.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.dll
+/home/ander/Downloads/bad_solid/SolidShopDemo/bin/Debug/net10.0/SolidShopDemo.pdb
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/rpswa.dswa.cache.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.AssemblyInfoInputs.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.AssemblyInfo.cs
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.csproj.CoreCompileInputs.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.MvcApplicationPartsAssemblyInfo.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.RazorAssemblyInfo.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.RazorAssemblyInfo.cs
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/scopedcss/bundle/SolidShopDemo.styles.css
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/scopedcss/projectbundle/SolidShopDemo.bundle.scp.css
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/58nyn3ds77-{0}-uyqx54trdp-uyqx54trdp.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/dd9zxnb952-{0}-61n19gt1b8-61n19gt1b8.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/nfsu94wmzc-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/lkfzxr10b1-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/bnqhu28vkz-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/nkp8vy44ny-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/lqieqs3z4w-{0}-aexeepp0ev-aexeepp0ev.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/9hsvl868ab-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/s8ekfy6mpp-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/3x1f80y8hd-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/g0ddpm7ldl-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/dy4ggms3m3-{0}-ub07r2b239-ub07r2b239.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/akqgytpine-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/mrgnbl9c90-{0}-b7pk76d08c-b7pk76d08c.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/vxi950txx8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/6fqrn381ow-{0}-rzd6atqjts-rzd6atqjts.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/nm77wi1b51-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/pfjrpt6l16-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/bpiqxi9l7g-{0}-jd9uben2k1-jd9uben2k1.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xiay87hvfj-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/i2jlhtk8p4-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/0pkjtkxotf-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/4kp76i5m1a-{0}-c2oey78nd0-c2oey78nd0.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/l238j007h6-{0}-tdbxkamptv-tdbxkamptv.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/uyo5jshjaq-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/83ws2thm3k-{0}-06098lyss8-06098lyss8.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/b9ybj4cynk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/wizaaw84ih-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/k20yllv8eq-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/a9zou36hpv-{0}-46ein0sx1k-46ein0sx1k.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/v3xi2zfasx-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/omiprez5qj-{0}-37tfw0ft22-37tfw0ft22.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/3ot0y1whob-{0}-hrwsygsryq-hrwsygsryq.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/qqkwlloki8-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/1ji918tvlz-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/yw126ry0an-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/w9pbrq2pdo-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xn84fmf23h-{0}-493y06b0oq-493y06b0oq.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/b2ikijpvt3-{0}-iovd86k7lj-iovd86k7lj.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/tx00wbsn9m-{0}-vr1egmr9el-vr1egmr9el.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/w9858uwvvj-{0}-kbrnm935zg-kbrnm935zg.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/zt116s7p18-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/l27mm7dgjh-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/othtf462ys-{0}-notf2xhcfb-notf2xhcfb.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/po9moyyju1-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/ogjy4kbjug-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/8hn4wzujv9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/ocjaql45gl-{0}-47otxtyo56-47otxtyo56.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/aba3ebd4p3-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xjttn3mk3h-{0}-356vix0kms-356vix0kms.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/cw03u0shpw-{0}-83jwlth58m-83jwlth58m.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/eym4mhj3gt-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/yzu6jsv9yl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/pnxxxxc1ze-{0}-ag7o75518u-ag7o75518u.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/i43w9e9aqp-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/8bg4fvycjq-{0}-0i3buxo5is-0i3buxo5is.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/24k67im8fk-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/vxestaj4m8-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/1ogueznlo3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/23pm0mvt3v-{0}-muycvpuwrr-muycvpuwrr.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/41v0z8mjtv-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/fx4dz8ir8s-{0}-mlv21k5csn-mlv21k5csn.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/stmtj6jszh-{0}-kcano342eb-kcano342eb.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/compressed/xq89g909w4-{0}-kcano342eb-kcano342eb.gz
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.build.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.build.json.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.development.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/swae.build.ex.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.dll
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/refint/SolidShopDemo.dll
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.pdb
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/SolidShopDemo.genruntimeconfig.cache
+/home/ander/Downloads/bad_solid/SolidShopDemo/obj/Debug/net10.0/ref/SolidShopDemo.dll
